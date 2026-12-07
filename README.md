@@ -1,30 +1,32 @@
-# Sujit Moharkar — Portfolio
+# Sujit Moharkar — Portfolio V2
 
-A personal portfolio presenting my education, technical skills and projects in AI, data science and software development.
+Recruiter-focused responsive portfolio for a B.E. AI & Data Science student. Built with plain HTML, CSS and JavaScript; no runtime dependencies, external font requests, tracking or build step.
 
-## Technology
+## Live website
+https://sujit3233.github.io/Sujit-Portfolio/
 
-HTML, CSS and vanilla JavaScript. No framework or build step is required.
+## Local preview
+Run `python3 -m http.server 8000` in the repository root and open http://localhost:8000.
 
-## Run locally
+## Features
+- Responsive glass-inspired layout and original portrait.
+- Dark/light modes with local preference persistence.
+- Direct project, resume, GitHub and LinkedIn links.
+- Accessible navigation, reduced-motion support and visible focus indicators.
+- Project statuses clearly separate prototypes and guided learning starters from completed professional work.
+- Visuals are conceptual diagrams, not fabricated screenshots or performance results.
 
-Open `index.html` in a browser, or serve the repository with `python3 -m http.server`.
+The existing resume PDF is retained without modification; review it for consistency before applications. Training and education details are self-reported; no credential PDF or verification link is published.
 
-## Structure
+## Restore V1
+The complete previous version (including assets) is stored in branch `backup/portfolio-v1-2026-12-07`, commit `e3aea1e16156b9b4382de88eab8c0962623db179`.
 
-- `index.html` — page content and sections
-- `style.css` — styling and responsive layout
-- `script.js` — interactive elements and motion
-- `assets/` — profile image, resume and favicon
-
-## Deployment
-
-For GitHub Pages, choose the `main` branch and root directory in the repository's Pages settings. The expected project URL is https://sujit3233.github.io/Sujit-Portfolio/ once Pages is enabled.
-
-Motion respects the user's reduced-motion preference. Google Fonts are used with system fallbacks.
-
-[GitHub profile](https://github.com/sujit3233) · [LinkedIn](https://www.linkedin.com/in/sujit-moharkar-a3044a245)
-
-## Featured work
-
-The portfolio links to the current MeetMind web prototype, DecisionLens local prototype, Data Science Practice project studio and Snaxora. Learning material is distinguished from completed projects. Resume asset is preserved; check it for consistency before applying.
+To restore that exact tree while retaining main history, create a new commit on main using the backup tree. Alternatively, from a clean local clone:
+```sh
+git switch main
+git pull --ff-only
+git restore --source=backup/portfolio-v1-2026-12-07 --staged --worktree .
+git commit -m "Restore portfolio V1"
+git push origin main
+```
+Fetch the backup branch first if needed. Do not force-push.
