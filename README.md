@@ -1,4 +1,4 @@
-# Sujit Moharkar — Portfolio V2
+# Sujit Moharkar — Portfolio V3
 
 Recruiter-focused responsive portfolio for a B.E. AI & Data Science student. Built with plain HTML, CSS and JavaScript; no runtime dependencies, external font requests, tracking or build step.
 
@@ -30,3 +30,7 @@ git commit -m "Restore portfolio V1"
 git push origin main
 ```
 Fetch the backup branch first if needed. Do not force-push.
+
+## V3
+
+Refined navigation, animations, project filters and case studies, live GitHub data with fallback, terminal and resume preview. V2 backup: `backup/before-portfolio-v3-2026-12-07`. Actual screenshots and credential links remain pending. Original assets preserved.

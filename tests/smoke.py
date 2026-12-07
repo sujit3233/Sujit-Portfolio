@@ -36,6 +36,12 @@ try:
                 page.locator("#navigation a[href='#work']").click()
                 assert page.locator("#menu").get_attribute("aria-expanded") == "false"
             assert page.locator("#work article").count() == 5
+            page.locator("[data-filter='ai']").click()
+            assert page.locator("#work article:visible").count() == 2
+            page.locator("[data-filter='all']").click()
+            assert page.locator("#work article:visible").count() == 5
+            page.locator("[data-command='whoami']").click()
+            assert "Sujit Moharkar" in page.locator("#terminal-output").inner_text()
             assert not errors, errors
             page.close()
         browser.close()
