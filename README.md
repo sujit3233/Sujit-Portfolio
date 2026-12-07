@@ -24,3 +24,7 @@ For GitHub Pages, choose the `main` branch and root directory in the repository'
 Motion respects the user's reduced-motion preference. Google Fonts are used with system fallbacks.
 
 [GitHub profile](https://github.com/sujit3233) · [LinkedIn](https://www.linkedin.com/in/sujit-moharkar-a3044a245)
+
+## Featured work
+
+The portfolio links to the current MeetMind web prototype, DecisionLens local prototype, Data Science Practice project studio and Snaxora. Learning material is distinguished from completed projects. Resume asset is preserved; check it for consistency before applying.
