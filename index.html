@@ -1,57 +1,193 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sujit Moharkar | Data Science & AI Portfolio</title>
-<meta name="description" content="Sujit Moharkar, B.E. AI and Data Science student, class of 2027. Explore Python, SQL, machine learning and applied AI projects. Open to internships in Pune and remotely.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Sujit Moharkar | Data Science & AI">
-<meta property="og:description" content="Selected work, technical skills and learning journey. Open to data and AI internships.">
-<meta property="og:url" content="https://sujit3233.github.io/Sujit-Portfolio/">
-<meta name="theme-color" content="#0b101b">
-<link rel="canonical" href="https://sujit3233.github.io/Sujit-Portfolio/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujit Moharkar — Data Science, Analytics, Python and AI/ML</title>
+<meta name="description" content="Portfolio of Sujit Moharkar, B.E. Artificial Intelligence and Data Science student at Savitribai Phule Pune University. Python, SQL, machine learning and applied AI projects.">
+<meta property="og:title" content="Sujit Moharkar — Portfolio">
+<meta property="og:description" content="Turning data into intelligence. Building ideas into reality.">
+<meta name="theme-color" content="#0e0e11">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="header"><div class="nav shell">
-<a class="brand" href="#home" aria-label="Sujit Moharkar home"><span class="monogram">SM</span><span>Sujit<span class="muted">.dev</span></span></a>
-<nav id="navigation" aria-label="Main navigation"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
-<div class="nav-actions"><button type="button" class="theme" id="theme" aria-label="Switch to light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><a class="button small nav-resume" href="assets/resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a><button id="menu" class="theme menu" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">☰</button></div>
-</div></header>
-<main id="main" class="shell">
-<section class="hero" id="home">
-<div class="hero-copy">
-<p class="availability"><span></span> Open to internships · Pune / Remote</p>
-<p class="eyebrow">HELLO, I'M</p>
-<h1>Sujit<br><span>Moharkar.</span></h1>
-<p class="role">AI & Data Science undergraduate <span>·</span> Class of 2027</p>
-<p class="lead">I turn questions into data-driven insights and build practical AI applications. Currently deepening my Python, SQL, analytics and machine learning skills through hands-on projects.</p>
-<div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="button" href="assets/resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a></div>
-<div class="social"><a href="https://github.com/sujit3233">GitHub ↗</a><a href="https://www.linkedin.com/in/sujit-moharkar-a3044a245">LinkedIn ↗</a><a href="mailto:sujitmoharkar0070@gmail.com">Email ↗</a></div>
-</div>
-<div class="portrait glass"><div class="portrait-grid" aria-hidden="true"></div><span class="portrait-label">PROFILE / 01</span><img src="assets/profile.png" width="767" height="1200" alt="Portrait of Sujit Moharkar" fetchpriority="high"><div class="portrait-caption"><span class="mini-label">CURRENT FOCUS</span><strong>Data · Analytics · AI</strong><span>Learning by building.</span></div></div>
+<div class="loader" id="loader" aria-hidden="true"><b>SM</b><i></i></div>
+<div class="progress" id="progress"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#home" class="logo" aria-label="Sujit Moharkar, home">SM</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#expertise">Expertise</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <span class="ind" id="ind"></span>
+  </nav>
+</header>
+
+<main>
+<!-- HERO: pinned stage, scroll drives the portrait -->
+<section id="home" class="stage" data-stage>
+  <div class="sticky">
+    <div class="glow"></div>
+    <h1 class="bigname" aria-label="Sujit Moharkar"><span id="n1">SUJIT</span><span id="n2">MOHARKAR</span></h1>
+
+    <figure class="photo" id="photo">
+      <img src="assets/profile.png" alt="Sujit Moharkar pointing towards the introduction" width="767" height="1200" fetchpriority="high">
+    </figure>
+
+    <div class="scene s1" id="s1">
+      <p class="role" aria-live="polite"><span id="role">Aspiring Data Scientist</span></p>
+      <p class="headline">Turning data into intelligence. Building ideas into reality.</p>
+      <p class="intro">I am an Artificial Intelligence and Data Science engineering student passionate about Python development, data analytics, machine learning, and building practical technology solutions.</p>
+      <div class="cta">
+        <a class="btn mag primary" href="assets/resume.pdf" download>Download resume</a>
+        <a class="btn mag" href="#projects">Explore projects</a>
+      </div>
+      <p class="links"><a href="https://github.com/sujit3233" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sujit-moharkar-a3044a245" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+
+    <div class="scene s2" id="s2">
+      <h2 class="kicker">About me</h2>
+      <p class="about">I am pursuing a B.E. in Artificial Intelligence and Data Science at Savitribai Phule Pune University. I am passionate about programming, data analysis, artificial intelligence, machine learning, and developing practical technology solutions.</p>
+      <dl class="facts">
+        <div><dt>Now</dt><dd>B.E. student, expected graduation 2027</dd></div>
+        <div><dt>Built</dt><dd>MeetMind AI, a multilingual meeting and learning assistant</dd></div>
+        <div><dt>Mindset</dt><dd>Learn a concept, then build something small with it</dd></div>
+        <div><dt>Goal</dt><dd>Internships and entry-level roles in data and AI</dd></div>
+      </dl>
+    </div>
+
+    <a class="scroll" id="scrollhint" href="#expertise" aria-label="Scroll to expertise"><span></span>Scroll</a>
+  </div>
 </section>
-<div class="quickfacts" aria-label="Profile at a glance"><div class="glass"><span class="mini-label">EDUCATION</span><strong>SPPU</strong><span>B.E. AI & Data Science</span></div><div class="glass"><span class="mini-label">GRADUATION</span><strong>2027</strong><span>Seeking internship opportunities</span></div><div class="glass"><span class="mini-label">CORE TOOLKIT</span><strong>Python + SQL</strong><span>Pandas · NumPy · scikit-learn</span></div></div>
-<section class="section" id="work"><div class="section-heading"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Projects with purpose.</h2></div><p>Explore the problem, approach, source code and current implementation status.</p></div>
-<div class="projects">
-<article class="project glass featured"><div class="project-content"><p class="tag"><span></span> FINAL-YEAR PROJECT · WEB PROTOTYPE</p><h3>MeetMind AI</h3><p>Intelligent multilingual meeting and learning assistant, co-developed with Shruti Yewale.</p><p class="detail">The challenge: turning recorded discussions into useful, reviewable knowledge. The web prototype supports consent-based recording, chunked transcription, editable notes, summaries and AI-assisted Q&A.</p><div class="chips"><span>Web Audio</span><span>IndexedDB</span><span>Cloudflare Workers AI</span><span>D1</span></div><div class="actions"><a class="button primary" href="https://meetmind-ai-studio.pages.dev/">Live demo ↗</a><a class="button" href="https://github.com/sujit3233/MeetMind-AI-Studio">Source & documentation ↗</a></div><p class="fine">Cloud AI availability and supported browser capture can vary.</p></div><figure class="visual meet"><figcaption>ARCHITECTURE · CONCEPTUAL DIAGRAM</figcaption><div class="flow"><div><i>01</i><b>Capture</b><small>Mic / supported tab</small></div><span aria-hidden="true">↓</span><div><i>02</i><b>Transcribe</b><small>Chunked cloud AI</small></div><span aria-hidden="true">↓</span><div><i>03</i><b>Understand</b><small>Notes · Q&A · export</small></div></div></figure></article>
-<article class="project glass"><p class="tag">DATA ANALYTICS · GUIDED STARTER</p><div class="visual chart-visual"><div class="chart-bars" aria-hidden="true"><i style="--h:76%"></i><i style="--h:42%"></i><i style="--h:62%"></i><i style="--h:32%"></i><i style="--h:90%"></i><i style="--h:55%"></i></div><span>ILLUSTRATIVE GRAPHIC · NOT MEASURED RESULTS</span></div><h3>E-commerce SQL analytics</h3><p>Reproducible synthetic orders dataset, revenue aggregation, repeat-customer queries and unit tests. A starter to extend with business questions and real data.</p><div class="chips"><span>SQL</span><span>Python</span><span>SQLite</span></div><a class="project-link" href="https://github.com/sujit3233/Data-Science-Practice/tree/main/Project-Studio/ecommerce-sql">Explore starter code ↗</a></article>
-<article class="project glass"><p class="tag">APPLIED AI · LOCAL PROTOTYPE</p><div class="visual document-visual" aria-label="Conceptual document analysis diagram"><div class="doc-icon"><span></span><span></span><span></span><span></span></div><div class="doc-result"><b>Notice → clarity</b><span>Summary</span><span>Required actions</span><span>Deadlines</span></div></div><h3>DecisionLens AI</h3><p>Prototype that turns complex official communications into plain-language summaries and action steps. Uses a local server-side AI integration; not a production legal service.</p><div class="chips"><span>React</span><span>TypeScript</span><span>Gemini SDK</span></div><a class="project-link" href="https://github.com/sujit3233/Sujit-Moharkar">Source code ↗</a> <a class="project-link" href="https://github.com/sujit3233/AI-For-Bharat">Design ↗</a></article>
-<article class="project glass"><p class="tag">LEARNING IN PUBLIC</p><h3>Data Science Practice</h3><p>A structured repository of practical exercises, interview guides and project starters covering SQL, Python, machine learning, visualization and analytics. Completed work is tracked separately from learning material.</p><div class="chips"><span>Python</span><span>SQL</span><span>ML</span><span>GitHub Actions</span></div><a class="project-link" href="https://github.com/sujit3233/Data-Science-Practice">Practice repository ↗</a></article>
-<article class="project glass"><p class="tag">WEB DEVELOPMENT · SHOWCASE</p><h3>Snaxora</h3><p>Responsive multi-page snack-brand showcase with product navigation, brand identity and email enquiry drafts. A front-end project, not an e-commerce backend.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/sujit3233/Snaxora-Website">Source code ↗</a></article>
-</div><div class="more glass"><div><strong>More work & learning experiments</strong><p>Python notebooks, ML project starters and repository activity.</p></div><a class="button" href="https://github.com/sujit3233?tab=repositories">All repositories ↗</a></div>
+
+<div class="marq" aria-hidden="true"><div><span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Ollama</span><span>Faster-Whisper</span><span>Streamlit</span><span>SQLite</span><span>Git</span><span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Ollama</span><span>Faster-Whisper</span><span>Streamlit</span><span>SQLite</span><span>Git</span></div></div>
+
+<section id="expertise" class="wrap">
+  <h2 class="sec">My areas of expertise</h2>
+  <p class="note">Five paths I am building towards. What I have used in projects and what I am still learning are kept separate.</p>
+  <div class="dx">
+    <ul class="dlist" role="tablist" aria-label="Areas of expertise">
+      <li><button role="tab" aria-selected="true" data-i="0">Data Science</button></li>
+      <li><button role="tab" aria-selected="false" data-i="1">Data Analytics</button></li>
+      <li><button role="tab" aria-selected="false" data-i="2">Python Development</button></li>
+      <li><button role="tab" aria-selected="false" data-i="3">AI and Machine Learning</button></li>
+      <li><button role="tab" aria-selected="false" data-i="4">AI and Data Science</button></li>
+    </ul>
+    <div class="dpanel" id="dpanel" role="tabpanel" aria-live="polite">
+      <div class="dviz" id="dviz"></div>
+      <div class="dtext">
+        <p id="ddesc"></p>
+        <p class="tags"><em>Focus</em><span id="dfocus"></span></p>
+        <p class="tags"><em>Tools</em><span id="dtools"></span></p>
+        <p class="tags"><em>Related project</em><span id="dproj"></span></p>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="section" id="skills"><div class="section-heading"><div><p class="eyebrow">02 / TECHNICAL TOOLKIT</p><h2>Tools I work with.</h2></div><p>Foundations, applied tools and current learning goals — no arbitrary skill percentages.</p></div>
-<div class="skill-grid"><article class="glass skill"><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><h3>Programming & databases</h3><div class="chips"><span>Python</span><span>SQL</span><span>MySQL</span><span>SQLite</span></div></article><article class="glass skill"><span class="skill-icon" aria-hidden="true">▥</span><h3>Data analysis & ML</h3><div class="chips"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>scikit-learn</span><span>EDA</span></div></article><article class="glass skill"><span class="skill-icon" aria-hidden="true">◎</span><h3>AI application tools</h3><div class="chips"><span>Whisper</span><span>Ollama</span><span>Streamlit</span><span>Workers AI</span><span>FFmpeg</span></div></article><article class="glass skill"><span class="skill-icon" aria-hidden="true">⌘</span><h3>Development workflow</h3><div class="chips"><span>Git</span><span>GitHub</span><span>Jupyter</span><span>Basic testing</span></div></article><article class="glass skill learning"><span class="skill-icon" aria-hidden="true">↗</span><h3>Currently strengthening</h3><div class="chips"><span>Advanced SQL</span><span>Excel</span><span>Power BI</span><span>Statistics</span><span>Model evaluation</span></div></article></div></section>
-<section class="section" id="journey"><div class="section-heading"><div><p class="eyebrow">03 / BACKGROUND</p><h2>My learning journey.</h2></div><p>Education, practical training and learning milestones.</p></div><div class="journey-grid">
-<article class="glass journey"><p class="mini-label">EDUCATION</p><h3>B.E. Artificial Intelligence & Data Science</h3><p>Savitribai Phule Pune University</p><div class="line"></div><strong>Expected graduation: 2027</strong><p>Reported SGPA: 9.14 · Class XII: 86% · Class X: 81%</p></article>
-<article class="glass journey"><p class="mini-label">PRACTICAL TRAINING</p><h3>Data Analytics & Data Science</h3><p>Kiran Academy · ongoing training</p><div class="line"></div><p>Focused on building practical data skills through structured study and exercises. Listed as training, not professional employment.</p></article>
-<article class="glass journey"><p class="mini-label">LEARNING CREDENTIAL</p><h3>Tata Data Analytics Job Simulation</h3><p>Virtual job simulation · completed March 2026</p><div class="line"></div><p>Learning experience, not employment at Tata. Credential verification available on request.</p></article>
-</div></section>
-<section class="section" id="contact"><div class="contact glass"><div><p class="eyebrow">04 / LET'S CONNECT</p><h2>Let's build something<br>that matters.</h2><p>Open to internships in Data Science, Data Analytics, AI/ML and Python Development. Pune or remote.</p><div class="actions"><a class="button primary" href="mailto:sujitmoharkar0070@gmail.com">Get in touch ↗</a><a class="button" href="assets/resume.pdf" download>Download résumé ↓</a></div></div><div class="contact-links"><a href="mailto:sujitmoharkar0070@gmail.com"><span>EMAIL</span><strong>sujitmoharkar0070@gmail.com</strong></a><a href="https://www.linkedin.com/in/sujit-moharkar-a3044a245"><span>LINKEDIN</span><strong>Connect with me ↗</strong></a><a href="https://github.com/sujit3233"><span>GITHUB</span><strong>Explore my code ↗</strong></a></div></div></section>
-</main><footer class="shell footer"><span>© <span id="year">2026</span> Sujit Moharkar</span><span>Built with HTML, CSS & JavaScript.</span><a href="#home">Back to top ↑</a></footer>
-</body></html>
+
+<section id="skills" class="wrap">
+  <h2 class="sec">Technical skills</h2>
+  <p class="note">Taken from my resume. No percentages: each item is either something I have used or is marked as still being learned.</p>
+  <div class="skills">
+    <div><h3>Programming and databases</h3><ul><li>Python</li><li>SQL</li><li>MySQL</li><li>SQLite</li></ul></div>
+    <div><h3>Data analysis and ML</h3><ul><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Scikit-learn</li><li>Data science fundamentals</li><li>Machine learning fundamentals</li></ul></div>
+    <div><h3>AI application tools</h3><ul><li>Faster-Whisper</li><li>Ollama (local LLM)</li><li>Streamlit</li><li>FFmpeg</li></ul></div>
+    <div><h3>Developer tools</h3><ul><li>Git</li><li>GitHub</li><li>Jupyter Notebook</li></ul></div>
+    <div><h3>Currently learning</h3><ul class="learn"><li>Power BI</li><li>TensorFlow</li><li>PyTorch</li></ul></div>
+  </div>
+</section>
+
+<section id="projects" class="wrap">
+  <h2 class="sec">Featured projects</h2>
+  <article class="proj">
+    <div class="pv pv1" aria-hidden="true"><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>audio → transcript → notes &amp; Q&amp;A</p></div>
+    <div class="pi">
+      <h3>MeetMind AI</h3><p class="cat">Applied AI, meeting intelligence, productivity</p>
+      <p>A co-developed multilingual meeting and learning assistant with browser recording, local session storage and optional cloud AI transcription and notes. Developed with Shruti Yewale.</p>
+      <ul>
+        <li>Microphone and supported browser-tab recording, with participant consent</li>
+        <li>Chunked AI transcription and editable transcripts</li>
+        <li>Meeting summaries, study notes, action items and AI-assisted Q&amp;A</li>
+        <li>Browser-local session library, playback and export</li>
+        <li>Cloudflare Pages Functions with server-side AI binding</li>
+      </ul>
+      <p class="stack">JavaScript, Web Audio, IndexedDB, Cloudflare Workers AI, D1</p>
+      <p class="meta">Status: web prototype · <a href="https://meetmind-ai-studio.pages.dev/" target="_blank" rel="noopener">Live demo</a> · <a href="https://github.com/sujit3233/MeetMind-AI-Studio" target="_blank" rel="noopener">Source code</a></p>
+    </div>
+  </article>
+  <article class="proj">
+    <div class="pv pv2" aria-hidden="true"><div class="ph"><b></b><b></b><b></b><b></b></div></div>
+    <div class="pi">
+      <h3>Data Science Practice</h3><p class="cat">SQL, Python, analytics, model evaluation</p>
+      <p>A structured learning repository containing exercises, reference guides, project briefs and a reproducible synthetic-data SQL starter. Progress is recorded only after review.</p>
+      <p class="stack">Python, SQL, SQLite, Pandas, scikit-learn learning path</p>
+      <p class="meta"><a href="https://github.com/sujit3233/Data-Science-Practice" target="_blank" rel="noopener">Practice repository</a> · <a href="https://github.com/sujit3233/Data-Science-Practice/tree/main/Project-Studio" target="_blank" rel="noopener">Project studio</a></p>
+    </div>
+  </article>
+  <article class="proj">
+    <div class="pv pv2" aria-hidden="true"><div class="brand">DecisionLens</div></div>
+    <div class="pi"><h3>DecisionLens AI</h3><p class="cat">Document understanding, civic assistance</p>
+      <p>A prototype for plain-language explanations of official notices, with local server-side AI requests. Not a production service or legal advice.</p>
+      <p class="stack">React, TypeScript, Vite, Gemini SDK</p>
+      <p class="meta"><a href="https://github.com/sujit3233/Sujit-Moharkar" target="_blank" rel="noopener">Source code</a> · <a href="https://github.com/sujit3233/AI-For-Bharat" target="_blank" rel="noopener">Design documents</a></p>
+    </div>
+  </article>
+  <article class="proj">
+    <div class="pv pv3" aria-hidden="true"><div class="brand">Snaxora</div></div>
+    <div class="pi">
+      <h3>Snaxora</h3><p class="cat">Branding, web design, food business</p>
+      <p>A front-end website for a snacks and wafers brand, focused on product presentation, brand identity and site structure.</p>
+      <ul><li>Product presentation</li><li>Brand identity</li><li>Website structure</li></ul>
+      <p class="stack">HTML, CSS</p>
+      <p class="meta">Status: source code published on GitHub · <a href="https://github.com/sujit3233/Snaxora-Website" target="_blank" rel="noopener">View repository</a></p>
+    </div>
+  </article>
+  <article class="proj">
+    <div class="pv pv2" aria-hidden="true"><div class="ph"><b></b><b></b><b></b><b></b></div></div>
+    <div class="pi">
+      <h3>SujitX</h3><p class="cat">Productivity, personal life management, iOS</p>
+      <p>A personal app concept for organizing study, gym, habits, goals and daily activities.</p>
+      <ul><li>Dashboard and daily planner</li><li>Tasks, goals and habits</li><li>Analytics</li></ul>
+      <p class="stack">SwiftUI, iOS, local data storage</p>
+      <p class="meta">Status: personal project, not listed on my resume</p>
+    </div>
+  </article>
+</section>
+
+<section id="education" class="wrap">
+  <h2 class="sec">Education</h2>
+  <ol class="tl">
+    <li><b>Expected 2027</b><div><h3>B.E. Artificial Intelligence and Data Science</h3><p>Savitribai Phule Pune University<br>SGPA 9.14</p></div></li>
+    <li><b>School</b><div><h3>Class XII: 86%, Class X: 81%</h3></div></li>
+  </ol>
+  <h3 class="sub">Learning journey</h3>
+  <p class="chips"><span>Python programming</span><span>SQL databases</span><span>Data science fundamentals</span><span>Data analytics</span><span>Artificial intelligence</span><span>Machine learning</span></p>
+  <p class="note" style="margin-top:2rem">Explore my <a href="https://github.com/sujit3233/Data-Science-Practice">Data Science Practice repository</a> for Python, SQL, statistics, ML and project exercises.</p>
+</section>
+
+<section class="wrap">
+  <h2 class="sec">What’s next?</h2>
+  <p class="big">I am preparing for my first professional step and looking for a team where I can learn quickly and contribute.</p>
+  <ul class="goals"><li>Data Science internships</li><li>Data Analyst internships</li><li>Python Developer internships</li><li>AI/ML internships</li><li>Junior Data Analyst roles</li><li>Entry-level AI and Data Science roles</li></ul>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2 class="sec">Contact</h2>
+  <p class="big">Have an internship, project or idea to discuss? Let’s talk.</p>
+  <a class="mail" href="mailto:sujitmoharkar0070@gmail.com">sujitmoharkar0070@gmail.com</a>
+  <div class="cta">
+    <a class="btn mag primary" href="tel:+918767943285">+91 8767943285</a>
+    <a class="btn mag" href="https://www.linkedin.com/in/sujit-moharkar-a3044a245" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn mag" href="https://github.com/sujit3233" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><span>Sujit Moharkar</span><span>© <script>document.write(new Date().getFullYear())</script> All rights reserved</span><a href="#home">Back to top ↑</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
